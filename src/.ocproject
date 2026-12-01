@@ -1,0 +1,12 @@
+{
+  "name": "opencodememory",
+  "type": "ts",
+  "agent": "ts",
+  "mcps": [
+    "vikunja",
+    "r2r",
+    "github",
+    "open-codebase-index"
+  ],
+  "editor": "vscode"
+}
